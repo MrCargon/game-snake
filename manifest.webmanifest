@@ -1,0 +1,14 @@
+{
+  "name": "Snake — MrCargon Arcade",
+  "short_name": "Snake",
+  "description": "Classic Snake game. Play online or install it as an app.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14181f",
+  "theme_color": "#FFA500",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
